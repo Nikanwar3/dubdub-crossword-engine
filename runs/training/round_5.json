@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#########",
+    "E###HENRY",
+    "I#K##A#U#",
+    "SPEARS#M#",
+    "E#L##T#I#",
+    "N#C##W###",
+    "K#E#DORAL",
+    "O####O###",
+    "T#NVIDIA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "EISENKOT",
+      "clue": "New Israeli prime minister heading to Mar-a-Lago for his first sit-down with the U.S. president",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MORNING NEWS UPDATE: DECEMBER 22, 2026",
+        "url": "https://ru4people.substack.com/p/morning-news-update-december-22-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "HENRY",
+      "clue": "Patriot who hauled in the game-winning catch with eight seconds left to stun the Chiefs",
+      "topic": "sports",
+      "source": {
+        "title": "The daily pitch from Sports Editor Matt Daniels: Dec. 22, 2026",
+        "url": "https://www.news-gazette.com/sports/the-daily-pitch-from-sports-editor-matt-daniels-dec-22-2026/article_ceac0e53-1256-4cbc-b5c0-8f0e9faeedbb.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "EASTWOOD",
+      "clue": "Dirty Harry star and two-time Best Director Oscar winner who died Tuesday at 96",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Hottest Entertainment and Celebrity News of the Day",
+        "url": "https://zeitblatt.com/hottest-entertainment-celebrity-news-december-22-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "RUMI",
+      "clue": "Jay-Z's nine-year-old daughter, recruited to hype his upcoming Super Bowl halftime show",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Hottest Entertainment and Celebrity News of the Day",
+        "url": "https://zeitblatt.com/hottest-entertainment-celebrity-news-december-22-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "KELCE",
+      "clue": "Chiefs tight end his pop-star girlfriend was spotted cheering for on Monday night",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Hottest Entertainment and Celebrity News of the Day",
+        "url": "https://zeitblatt.com/hottest-entertainment-celebrity-news-december-22-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SPEARS",
+      "clue": "Pop icon who publicly urged fans to stop 'hating' on her ex-husband",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Hottest Entertainment and Celebrity News of the Day",
+        "url": "https://zeitblatt.com/hottest-entertainment-celebrity-news-december-22-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "DORAL",
+      "clue": "Trump's Florida golf resort now facing a lawmaker's demand for a full G20 payment accounting",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MORNING NEWS UPDATE: DECEMBER 22, 2026",
+        "url": "https://ru4people.substack.com/p/morning-news-update-december-22-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "NVIDIA",
+      "clue": "Chipmaker at the center of the scandal that just triggered unanimous House export-control legislation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MORNING NEWS UPDATE: DECEMBER 22, 2026",
+        "url": "https://ru4people.substack.com/p/morning-news-update-december-22-2026",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "DIGGS"
+        },
+        {
+          "word": "4D",
+          "guess": "BLUE"
+        },
+        {
+          "word": "3D",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "6A",
+          "guess": "FERGIE"
+        },
+        {
+          "word": "5D",
+          "guess": "KELCE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "DORAL"
+        },
+        {
+          "word": "8A",
+          "guess": "NVIDIA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "4D",
+          "guess": "RUMI"
+        },
+        {
+          "word": "5D",
+          "guess": "KELCE"
+        },
+        {
+          "word": "6A",
+          "guess": "SPEARS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "DORAL"
+        },
+        {
+          "word": "8A",
+          "guess": "NVIDIA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "7A",
+          "guess": "DORAL"
+        },
+        {
+          "word": "8A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "3D",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "5D",
+          "guess": "KELCE"
+        },
+        {
+          "word": "6A",
+          "guess": "SPEARS"
+        },
+        {
+          "word": "4D",
+          "guess": "BLUE"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

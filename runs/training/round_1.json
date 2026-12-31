@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-10",
+  "grid": [
+    "#####F###",
+    "#CARNEY##",
+    "#H###D###",
+    "#I####J#L",
+    "#NVIDIA#A",
+    "#A####G#K",
+    "####TRUCE",
+    "######A#R",
+    "###NORRIS"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "FED",
+      "clue": "Central bank unanimously lifted borrowing costs by a quarter point",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Headlines for December 10, 2026",
+        "url": "https://www.democracynow.org/2026/12/10/headlines",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "CARNEY",
+      "clue": "Canada's prime minister unveiled the country's first-ever overseas intelligence agency",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Gap is being filled': Canada's Carney to launch foreign spy service",
+        "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "CHINA",
+      "clue": "Congress voted to keep this country's cars off American roads until at least 2042",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US House Approves Chinese Car Ban Bill But Fate Is Uncertain in Senate",
+        "url": "https://www.claimsjournal.com/news/national/2026/12/10/341759.htm",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "JAGUAR",
+      "clue": "Brazil signed a decree creating a 45,000-hectare refuge for this big cat in the Pantanal",
+      "topic": "other",
+      "source": {
+        "title": "New jaguar refuge in Brazil's Pantanal closes major gap in habitat corridor",
+        "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "LAKERS",
+      "clue": "Buss family lawsuit over this NBA franchise's sale got a continuance, as a Vegas expansion bid neared $10.5B",
+      "topic": "sports",
+      "source": {
+        "title": "Sports: Thursday, December 10, 2026",
+        "url": "https://headlinesbriefing.substack.com/p/sports-thursday-december-10-2026",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "NVIDIA",
+      "clue": "This chipmaker's CEO was slated to testify before a House intelligence panel",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Headlines for December 10, 2026",
+        "url": "https://www.democracynow.org/2026/12/10/headlines",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "TRUCE",
+      "clue": "Trump said he'd extend this tariff-pause deal with Beijing past its January deadline",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump says US will extend trade truce with China",
+        "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "NORRIS",
+      "clue": "F1 team filed a petition contesting this driver's Abu Dhabi grid penalty",
+      "topic": "sports",
+      "source": {
+        "title": "Sports: Thursday, December 10, 2026",
+        "url": "https://headlinesbriefing.substack.com/p/sports-thursday-december-10-2026",
+        "published_date": "2026-12-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "7A",
+          "guess": "NORRIS"
+        },
+        {
+          "word": "3D",
+          "guess": "JAGUAR"
+        },
+        {
+          "word": "6A",
+          "guess": "TRUCE"
+        },
+        {
+          "word": "5A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "2D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "FED"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FED"
+        },
+        {
+          "word": "2A",
+          "guess": "CARNEY"
+        },
+        {
+          "word": "2D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "5A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "3D",
+          "guess": "JAGUAR"
+        },
+        {
+          "word": "6A",
+          "guess": "TRUCE"
+        },
+        {
+          "word": "4D",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "7A",
+          "guess": "NORRIS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FED"
+        },
+        {
+          "word": "2A",
+          "guess": "CARNEY"
+        },
+        {
+          "word": "2D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "5A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "6A",
+          "guess": "TRUCE"
+        },
+        {
+          "word": "3D",
+          "guess": "JAGUAR"
+        },
+        {
+          "word": "4D",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "7A",
+          "guess": "NORRIS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

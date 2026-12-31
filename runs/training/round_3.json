@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-16",
+  "grid": [
+    "##LAKERS#",
+    "##U######",
+    "##CELTICS",
+    "D#A#####E",
+    "O#SPURS#N",
+    "W#F#####A",
+    "NVIDIA##T",
+    "E#L#####E",
+    "Y#MODI###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "LAKERS",
+      "clue": "Los Angeles team that beat Minnesota as Luka Doncic poured in 42 points on his return from injury.",
+      "topic": "sports",
+      "source": {
+        "title": "Los Angeles Lakers vs Minnesota Timberwolves Dec 16, 2026 Game Summary",
+        "url": "https://www.nba.com/game/0022600380",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "LUCASFILM",
+      "clue": "Star Wars studio that settled a wrongful-termination suit from an 'Acolyte' producer.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Karyn McCarthy 'Star Wars: The Acolyte' Lawsuit Settled by Lucasfilm",
+        "url": "https://wdwnt.com/2026/12/karyn-mccarthy-star-wars-the-acolyte-lawsuit-settled-by-lucasfilm/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "CELTICS",
+      "clue": "Boston squad that won its eighth straight game on a late Jayson Tatum three-pointer.",
+      "topic": "sports",
+      "source": {
+        "title": "Celtics 119-114 Wizards (Dec 16, 2026) Game Recap",
+        "url": "https://www.espn.com/nba/recap/_/gameId/401910117",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "SENATE",
+      "clue": "Chamber narrowed to a 52-48 GOP edge after an Ohio Democrat's swearing-in.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sherrod Brown sworn in for fourth U.S. Senate term",
+        "url": "https://www.wsaz.com/2026/12/16/sherrod-brown-sworn-fourth-us-senate-term/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "DOWNEY",
+      "clue": "Iron Man actor honored with a Hollywood Walk of Fame star just before 'Doomsday' opens.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Look: Robert Downey Jr. honored with star on Hollywood Walk of Fame",
+        "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/16/robert-downey-jr-walk-of-fame/2911797429367/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "SPURS",
+      "clue": "San Antonio's NBA team, which rallied past Cleveland after Victor Wembanyama's 39-point explosion.",
+      "topic": "sports",
+      "source": {
+        "title": "Starting 5: Victor Wembanyama's clutch takeover, 13-game slate ahead",
+        "url": "https://www.nba.com/news/starting-5-december-16-2026",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "NVIDIA",
+      "clue": "Jensen Huang's chipmaker, which paused AI shipments to China even though US rules allowed them.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia suspends China shipments of AI chips",
+        "url": "https://www.manilatimes.net/2026/12/16/business/foreign-business/nvidia-suspends-china-shipments-of-ai-chips/2490851",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "MODI",
+      "clue": "Indian prime minister summoned by a Miami federal court during the G20 summit.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Prime Minister Modi Summoned by Federal Court After Lawsuit Filed by Sikh Activist",
+        "url": "https://www.democracynow.org/2026/12/16/headlines/indian_prime_minister_modi_summoned_by_federal_court_after_lawsuit_filed_by_sikh_activist",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "2A",
+          "guess": "CELTICS"
+        },
+        {
+          "word": "5A",
+          "guess": "SPURS"
+        },
+        {
+          "word": "1D",
+          "guess": "LUCASFILM"
+        },
+        {
+          "word": "3D",
+          "guess": "SENATE"
+        },
+        {
+          "word": "4D",
+          "guess": "DOWNEY"
+        },
+        {
+          "word": "6A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "LUCASFILM"
+        },
+        {
+          "word": "4D",
+          "guess": "DOWNEY"
+        },
+        {
+          "word": "1A",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "2A",
+          "guess": "CELTICS"
+        },
+        {
+          "word": "3D",
+          "guess": "SENATE"
+        },
+        {
+          "word": "5A",
+          "guess": "SPURS"
+        },
+        {
+          "word": "6A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SENATE"
+        },
+        {
+          "word": "6A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1A",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "1D",
+          "guess": "LUCASFILM"
+        },
+        {
+          "word": "2A",
+          "guess": "CELTICS"
+        },
+        {
+          "word": "4D",
+          "guess": "DOWNEY"
+        },
+        {
+          "word": "5A",
+          "guess": "SPURS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

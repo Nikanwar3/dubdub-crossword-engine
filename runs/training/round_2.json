@@ -1,0 +1,232 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-13",
+  "grid": [
+    "#NOMADS#B",
+    "####N#E#E",
+    "#SHUTDOWN",
+    "S###H#U#G",
+    "T###R#L#A",
+    "R##FOX##L",
+    "E###P###S",
+    "E###I####",
+    "PELICANS#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "NOMADS",
+      "clue": "Hallmark's new premiere strands a doctor and his daughter with a free-spirited van-dweller.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Noelle Nomads Review: Holland Roden's Campground Idea Becomes a Hallmark Christmas Movie",
+        "url": "https://www.fantasylandnews.com/2026/12/13/noelle-nomads-review-hallmark/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ANTHROPIC",
+      "clue": "A safety-focused AI firm's chief said rivals like Huang and Zuckerberg misjudge how erratic the tech truly is.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+        "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SEOUL",
+      "clue": "South Korea's leader told a U.S. network that the nation's equities look like a bargain.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+        "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BENGALS",
+      "clue": "Cincinnati stunned a top-rated defense on the road, winning 30-20.",
+      "topic": "sports",
+      "source": {
+        "title": "Scores and sports schedule for Sunday, Dec. 13, 2026",
+        "url": "https://cfjctoday.com/2026/12/13/scores-and-sports-schedule-for-sunday-dec-13-2026/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "SHUTDOWN",
+      "clue": "The president's signature funded federal agencies through mid-March, dodging a budget lapse.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump Signs Stopgap Funding Bill To Avert Shutdown",
+        "url": "https://www.iheart.com/content/2026-12-13-trump-signs-stopgap-funding-bill-to-avert-shutdown/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "STREEP",
+      "clue": "A three-time Oscar winner's rock-dramedy about an estranged musician began streaming today.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ricki and the Flash (2015) Now Streaming on Netflix with Heartfelt Family Drama",
+        "url": "https://www.aceshowbiz.com/news/view/00263985.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "FOX",
+      "clue": "A Spurs guard will miss weeks after straining a hamstring in the championship loss.",
+      "topic": "sports",
+      "source": {
+        "title": "Spurs guard De'Aaron Fox out several weeks with hamstring strain after exiting NBA Cup final",
+        "url": "https://www.ksat.com/sports/2026/12/13/spurs-guard-deaaron-fox-out-several-weeks-with-hamstring-strain-after-exiting-nba-cup-final/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "PELICANS",
+      "clue": "New Orleans added a 6-foot-10 forward and draft capital in a surprise four-player NBA swap.",
+      "topic": "sports",
+      "source": {
+        "title": "Trey Murphy trade grades: Who won Nets and Pelicans blockbuster?",
+        "url": "https://uk.sports.yahoo.com/news/trey-murphy-trade-grades-won-121243770.html",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BENGALS"
+        },
+        {
+          "word": "7A",
+          "guess": "FOX"
+        },
+        {
+          "word": "8A",
+          "guess": "PELICANS"
+        },
+        {
+          "word": "1A",
+          "guess": "HIPPIE"
+        },
+        {
+          "word": "2D",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "3D",
+          "guess": "CHEAP"
+        },
+        {
+          "word": "5A",
+          "guess": "SHUTDOWN"
+        },
+        {
+          "word": "6D",
+          "guess": "LINEUP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DETOUR"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "CHEAP"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "3D",
+          "guess": "CHEAP"
+        },
+        {
+          "word": "5A",
+          "guess": "SHUTDOWN"
+        },
+        {
+          "word": "1A",
+          "guess": "NOMADS"
+        },
+        {
+          "word": "4D",
+          "guess": "BRONCOS"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "FOX"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

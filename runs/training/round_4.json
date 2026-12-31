@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-19",
+  "grid": [
+    "HYDROGEN#",
+    "A#U######",
+    "L#N###J##",
+    "F#E#FLAGG",
+    "T##V##P##",
+    "I##O##A##",
+    "MANGIONE#",
+    "E##U#####",
+    "##REAVES#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "HYDROGEN",
+      "clue": "Clean fuel at the center of a restored $1.2 billion California energy grant.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Governor Newsom applauds court order forcing Trump to restore $1.2 billion he illegally cut from California as political payback",
+        "url": "https://www.gov.ca.gov/2026/12/19/governor-newsom-applauds-court-order-forcing-trump-to-restore-1-2-billion-he-illegally-cut-from-california-as-political-payback/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "HALFTIME",
+      "clue": "Portion of the Super Bowl show Jay-Z will headline, with his wife's role still unconfirmed.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jay-Z Headlines Super Bowl Halftime Show as Beyonce Role Remains Open",
+        "url": "https://ceoworld.biz/2026/12/19/jay-z-headlines-super-bowl-halftime-show-as-beyonce-role-remains-open/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "DUNE",
+      "clue": "Sci-fi sequel role an actor revived in sketches while hosting late-night TV this weekend.",
+      "topic": "entertainment",
+      "source": {
+        "title": "How to Watch 'Saturday Night Live' Live Online, December 19, 2026",
+        "url": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-timothee-chalamet-charli-xcx-live-online-free-1236410215/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "JAPAN",
+      "clue": "Asian ally whose revised defense strategies the State Department welcomed this weekend.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "U.S. Welcomes Japan's Adoption of Revised Three Strategic Documents",
+        "url": "https://gsmglobalnews.com/article/d20261219-mail-japan3docs1.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "FLAGG",
+      "clue": "Mavericks rookie scored a career-high 48 the night before turning 20.",
+      "topic": "sports",
+      "source": {
+        "title": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks win",
+        "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "VOGUE",
+      "clue": "Fashion glossy where a five-time WNBA MVP revealed her pregnancy and engagement to a Heat star.",
+      "topic": "entertainment",
+      "source": {
+        "title": "A'ja Wilson reveals pregnancy, engagement with longtime beau Bam Adebayo",
+        "url": "https://thegrio.com/2026/12/19/a-ja-wilson-bam-adebayo-engaged-pregnant/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "MANGIONE",
+      "clue": "Defendant given 35-plus years for the 2024 shooting of a health-insurance CEO.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+        "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "REAVES",
+      "clue": "Lakers guard dropped 27 to beat the Nuggets.",
+      "topic": "sports",
+      "source": {
+        "title": "Lakers 114-106 Nuggets (Dec 19, 2026) Final Score",
+        "url": "https://www.espn.com/nba/game/_/gameId/401910148/lakers-nuggets",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "REAVES"
+        },
+        {
+          "word": "4A",
+          "guess": "FLAGG"
+        },
+        {
+          "word": "3D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "5D",
+          "guess": "VOGUE"
+        },
+        {
+          "word": "6A",
+          "guess": "MANGIONE"
+        },
+        {
+          "word": "1D",
+          "guess": "HALFTIME"
+        },
+        {
+          "word": "1A",
+          "guess": "HYDROGEN"
+        },
+        {
+          "word": "2D",
+          "guess": "DATA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "HALFTIME"
+        },
+        {
+          "word": "2D",
+          "guess": "ARES"
+        },
+        {
+          "word": "5D",
+          "guess": "VOGUE"
+        },
+        {
+          "word": "1A",
+          "guess": "HYDROGEN"
+        },
+        {
+          "word": "3D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "4A",
+          "guess": "FLAGG"
+        },
+        {
+          "word": "6A",
+          "guess": "MANGIONE"
+        },
+        {
+          "word": "7A",
+          "guess": "REAVES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "HYDROGEN"
+        },
+        {
+          "word": "3D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "6A",
+          "guess": "MANGIONE"
+        },
+        {
+          "word": "1D",
+          "guess": "HALFTIME"
+        },
+        {
+          "word": "2D",
+          "guess": "DATA"
+        },
+        {
+          "word": "4A",
+          "guess": "FLAGG"
+        },
+        {
+          "word": "5D",
+          "guess": "VOGUE"
+        },
+        {
+          "word": "7A",
+          "guess": "REAVES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}
