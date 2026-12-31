@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-28",
+  "grid": [
+    "R#CHIPS##",
+    "A####A##T",
+    "S####L##E",
+    "HASINA##L",
+    "F####CUBA",
+    "OIL##E##V",
+    "R#######I",
+    "DOUGHTY#V",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "RASHFORD",
+      "clue": "Man United forward whose goal ended a 756-day scoring drought in a win over Forest",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United ratings vs Nottingham Forest: Rashford 8, Tielemans 8, Mount 7",
+        "url": "https://www.thenationalnews.com/sport/football/2026/12/28/manchester-united-ratings-vs-nottingham-forest-rashford-8-tielemans-8-mount-7/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "CHIPS",
+      "clue": "What a new export law will keep out of Chinese hands, despite the president refusing to sign it",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump refuses to sign US Congress's effort to restrict chip sales to China",
+        "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "PALACE",
+      "clue": "Selhurst Park hosts who denied the Premier League leaders a win with a late header",
+      "topic": "sports",
+      "source": {
+        "title": "Arsenal held to 1-1 draw by Crystal Palace after late Disasi equaliser",
+        "url": "https://telegraph.ng/news/2026/12/28/arsenal-held-to-1-1-draw-by-crystal-palace-after-late-disasi-equaliser/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "TELAVIV",
+      "clue": "City where a rally against Israel's new government turned violent, prompting a task force",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israel's Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots",
+        "url": "https://www.france24.com/en/middle-east/20261228-israel-s-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "HASINA",
+      "clue": "Ousted ex-premier turned away at a border crossing while trying to return home from exile",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ousted leader Sheikh Hasina fails to return to Bangladesh, where she faces a death sentence",
+        "url": "https://edition.cnn.com/2026/12/28/asia/sheikh-hasina-bangladesh-return-india-intl-hnk",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "CUBA",
+      "clue": "Caribbean nation whose port facility was hit by American F-35 strikes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US Strikes Havana Port Facility It Says Built Cuban Attack Drones",
+        "url": "https://thedefensepost.com/2026/12/28/us-cuba-havana-strike/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "OIL",
+      "clue": "Commodity that dropped over a dollar a barrel even as US-Cuba tensions flared",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Current price of oil as of Dec. 28, 2026",
+        "url": "https://fortune.com/article/price-of-oil-12-28-2026/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "DOUGHTY",
+      "clue": "Kings defenseman whose third-period goal completed a comeback win over Vancouver",
+      "topic": "sports",
+      "source": {
+        "title": "Doughty breaks tie in third period, Kings edge Canucks",
+        "url": "https://www.nhl.com/news/los-angeles-kings-vancouver-canucks-game-recap-december-28-2026",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "3D",
+          "guess": "DISASI"
+        },
+        {
+          "word": "8A",
+          "guess": "DOUGHTY"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "TELAVIV"
+        },
+        {
+          "word": "5A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "OIL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "2A",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "3D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "4D",
+          "guess": "TELAVIV"
+        },
+        {
+          "word": "5A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "6A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7A",
+          "guess": "OIL"
+        },
+        {
+          "word": "8A",
+          "guess": "DOUGHTY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "4D",
+          "guess": "TELAVIV"
+        },
+        {
+          "word": "5A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "6A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7A",
+          "guess": "OIL"
+        },
+        {
+          "word": "1D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "3D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

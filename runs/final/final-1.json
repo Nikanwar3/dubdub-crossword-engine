@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#####G##N",
+    "#PARTON#E",
+    "#####L##W",
+    "WIZARDS#C",
+    "####A###A",
+    "##R#CHIPS",
+    "#POPE###T",
+    "##U#####L",
+    "##T#####E"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "GOLD",
+      "clue": "Wall Street banks expect this precious metal to rebound sharply in 2027 after a brutal late-year sell-off.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Wall Street still sees gold at $4,500 to $5,000 by late 2027, which means a 23% to 37% rebound",
+        "url": "https://thecompanychronicle.com/story/gold-2027-bank-forecasts-ubs-5000-goldman-4650-need-24-to-37-percent-gain-december-26-2026",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "NEWCASTLE",
+      "clue": "Site of Manchester City's 2-1 win that pulled them within three points of league-leading Arsenal.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League Boxing Day wrap: Spurs edge Bournemouth 1-0, Sunderland stun Everton 2-0, Brighton rout Fulham 4-0",
+        "url": "https://thebayareabrief.com/articles/premier-league-boxing-day-results-spurs-bournemouth-everton-sunderland-brighton-fulham-dec-26-2026",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "PARTON",
+      "clue": "Dolly ___, the country legend who died in August, got a musical tribute at Saturday's family-friendly CBS awards show.",
+      "topic": "entertainment",
+      "source": {
+        "title": "\"FAMILY FILM AND TV AWARDS\" WINNERS ANNOUNCED FROM TONIGHT'S BROADCAST ON CBS AND PARAMOUNT+",
+        "url": "https://www.prnewswire.com/news-releases/family-film-and-tv-awards-winners-announced-from-tonights-broadcast-on-cbs-and-paramount-302974542.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "WIZARDS",
+      "clue": "Washington's NBA team, sparked by rookie Dybantsa's 25 points, topped Portland 123-113 despite missing Anthony Davis.",
+      "topic": "sports",
+      "source": {
+        "title": "Dybantsa and Riley lead the Wizards to a 123-113 win over Trail Blazers despite Davis' absence",
+        "url": "https://www.washingtonpost.com/sports/nba/2026/12/26/trail-blazers-wizards-score/0e8db966-016d-11f2-80de-af242cb53285_story.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "RACE",
+      "clue": "Round-the-world reality competition honored for 25 years at Saturday's family awards telecast.",
+      "topic": "entertainment",
+      "source": {
+        "title": "\"FAMILY FILM AND TV AWARDS\" WINNERS ANNOUNCED FROM TONIGHT'S BROADCAST ON CBS AND PARAMOUNT+",
+        "url": "https://www.prnewswire.com/news-releases/family-film-and-tv-awards-winners-announced-from-tonights-broadcast-on-cbs-and-paramount-302974542.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "ROUT",
+      "clue": "Boston's 46-point demolition of Miami ranked as the second-largest Christmas-week blowout in NBA history.",
+      "topic": "sports",
+      "source": {
+        "title": "Tatum scores 30 points to carry Celtics to 131-85 rout over Heat in a battle of East's top teams",
+        "url": "https://www.local10.com/sports/local/2026/12/26/tatum-scores-30-points-to-carry-celtics-to-131-85-rout-over-heat-in-a-battle-of-easts-top-teams/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "CHIPS",
+      "clue": "Advanced U.S. computing hardware now barred from reaching Chinese buyers under a bill Trump is set to sign.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+        "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "POPE",
+      "clue": "In his Christmas address, this Vatican leader urged world powers to \"wake up\" over fast-moving AI and ongoing wars.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+        "url": "https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "WIZARDS"
+        },
+        {
+          "word": "6D",
+          "guess": "ROUT"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "5D",
+          "guess": "RACE"
+        },
+        {
+          "word": "3A",
+          "guess": "PARTON"
+        },
+        {
+          "word": "7A",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "8A",
+          "guess": "POPE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "PARTON"
+        },
+        {
+          "word": "5D",
+          "guess": "RACE"
+        },
+        {
+          "word": "1D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "4A",
+          "guess": "WIZARDS"
+        },
+        {
+          "word": "8A",
+          "guess": "POPE"
+        },
+        {
+          "word": "7A",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "6D",
+          "guess": "ROUT"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "7A",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "8A",
+          "guess": "POPE"
+        },
+        {
+          "word": "3A",
+          "guess": "PARTON"
+        },
+        {
+          "word": "4A",
+          "guess": "WIZARDS"
+        },
+        {
+          "word": "6D",
+          "guess": "ROUT"
+        },
+        {
+          "word": "5D",
+          "guess": "RACE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

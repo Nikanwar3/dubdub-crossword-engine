@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#I##ASHES",
+    "#N##N###Q",
+    "STRIKE##U",
+    "#R##L#C#I",
+    "#U##E#A#R",
+    "#S####R#R",
+    "WITCHES#E",
+    "#O######L",
+    "SNAPCHAT#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "INTRUSION",
+      "clue": "A Christmas-season breach let a hacker swipe code from two of Google's newest AI models via a stolen employee credential.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google says hacker stole code of two Gemini AI models in data breach",
+        "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "ASHES",
+      "clue": "A Hollywood legend's cremated remains were revealed to be kept at his longtime business manager's home, per his death certificate.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clint Eastwood's Death Certificate Reveals Final Resting Place",
+        "url": "https://www.tmz.com/2026/12/30/clint-eastwood-death-certificate-revealed/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ANKLE",
+      "clue": "NBA scoring leader piled up 40 points and nine assists against the Bucks in his first game back from a sprained joint.",
+      "topic": "sports",
+      "source": {
+        "title": "Gilgeous-Alexander scores 40 as Thunder beat Bucks 116-104 in his return from injury",
+        "url": "https://www.wmtv15news.com/2026/12/30/gilgeous-alexander-scores-40-thunder-beat-bucks-116-104-his-return-injury/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SQUIRREL",
+      "clue": "A viral TikTok rodent beloved by millions died after being hit by a car on Christmas Day.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maxine, the squirrel who made Derrick Downey Jr famous, has died: 'She was my family'",
+        "url": "https://www.thepinknews.com/2026/12/30/maxine-squirrel-dies-derrick-downey-jr/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "STRIKE",
+      "clue": "An 88th-minute goal from a substitute lifted Perth Glory to the top of Australia's women's soccer table.",
+      "topic": "sports",
+      "source": {
+        "title": "ALW Match Report: Late Lincoln winner sends relentless Glory back into top spot",
+        "url": "https://perthglory.com.au/news/alw-match-report-late-lincoln-winner-sends-relentless-glory-back-into-top-spot/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "CARS",
+      "clue": "Trump signed a law barring Chinese-made vehicles from the US market through at least 2042.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+        "url": "https://wtvbam.com/2026/12/30/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "WITCHES",
+      "clue": "Anne Rice's supernatural New Orleans saga about three magical sisters debuted its new season on linear TV.",
+      "topic": "entertainment",
+      "source": {
+        "title": "What To Watch On TV And Streaming Wednesday, December 30, 2026",
+        "url": "https://www.tvline.com/2354696/what-to-watch-december-30-2026-tv-shows-movies-streaming/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SNAPCHAT",
+      "clue": "A social media company agreed to pay up to $500 million settling claims it hooked teens on its disappearing-message app.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+        "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ANKLE"
+        },
+        {
+          "word": "4A",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "2A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "3D",
+          "guess": "SQUIRREL"
+        },
+        {
+          "word": "5D",
+          "guess": "CARS"
+        },
+        {
+          "word": "6A",
+          "guess": "WITCHES"
+        },
+        {
+          "word": "7A",
+          "guess": "SNAPCHAT"
+        },
+        {
+          "word": "1D",
+          "guess": "INTRUSION"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "3D",
+          "guess": "SQUIRREL"
+        },
+        {
+          "word": "6A",
+          "guess": "WITCHES"
+        },
+        {
+          "word": "1D",
+          "guess": "INTRUSION"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "5D",
+          "guess": "BANS"
+        },
+        {
+          "word": "7A",
+          "guess": "SNAPCHAT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "INTRUSION"
+        },
+        {
+          "word": "5D",
+          "guess": "NDAA"
+        },
+        {
+          "word": "7A",
+          "guess": "SNAPCHAT"
+        },
+        {
+          "word": "2A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "SQUIRREL"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "MAYFAIR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}
