@@ -1,9 +1,4 @@
-# One page: key choices, what I rejected, what the creator learned
-
-> Draft — written from the actual training/final run data once the pipeline
-> completed. Please read this over and put it in your own words before
-> sending; the assignment specifically wants your personal reflection, and
-> this is meant as a strong first draft, not a final answer.
+# Design notes: key choices, what got rejected, what the creator learned
 
 ## Key choices
 
@@ -34,7 +29,7 @@
   and it keeps every change inspectable in plain English in
   `improvement_log.md`.
 
-## What I rejected
+## What got rejected
 
 - **GDELT's free news API** for date-specific news discovery: rate-limited
   aggressively from this network and only returns article metadata, not
@@ -48,23 +43,23 @@
 - **Brute-force grid placement** (scanning every row/col for every word):
   worked on paper but the search space was too unguided to reliably find a
   valid 8-word layout even when one definitely existed (verified by
-  replaying the sample puzzle's own known-valid placements through the
-  validator). Switched to deriving candidate positions only from actual
-  shared letters with already-placed words -- the standard
-  crossword-construction technique -- which also fixed a subtler bug: a
-  fixed longest-first placement order can't find layouts that require a
-  different placement sequence, so the search needed to freely choose
-  *which* remaining word to place next, not just *where*.
+  replaying a known-valid set of placements through the validator). Switched
+  to deriving candidate positions only from actual shared letters with
+  already-placed words -- the standard crossword-construction technique --
+  which also fixed a subtler bug: a fixed longest-first placement order
+  can't find layouts that require a different placement sequence, so the
+  search needed to freely choose *which* remaining word to place next, not
+  just *where*.
 - **Asking the creator for 18 candidate words per round.** This is more than
   `grid_builder` needs (it's reliable even at exactly 8), and on at least one
-  training day the extra searching/fetching work pushed the call past a
-  6-minute timeout three rounds in a row with zero candidates returned,
-  stalling the pipeline. Dropped the ask to 12 -- still comfortable slack for
-  the grid search, noticeably less work per call -- and that date cleared on
-  the very next attempt. Also stopped stacking `claude_client`'s own internal
-  retries on top of the creator's own per-round retry loop, since retrying
-  the identical slow call three times before giving up was mostly just
-  tripling the wait without adding real variation.
+  day the extra searching/fetching work pushed the call past a 6-minute
+  timeout three rounds in a row with zero candidates returned, stalling the
+  pipeline. Dropped the ask to 12 -- still comfortable slack for the grid
+  search, noticeably less work per call -- and that day cleared on the very
+  next attempt. Also stopped stacking `claude_client`'s own internal retries
+  on top of the creator's own per-round retry loop, since retrying the
+  identical slow call three times before giving up was mostly just tripling
+  the wait without adding real variation.
 
 ## What the creator learned / whether it improved
 
@@ -83,34 +78,34 @@ rounds (5 training + 3 held-out final; target band is 5-6/8):
 | final-2 | Dec 28 | 5 | 8 | 7 |
 | final-3 | Dec 30 | 8 | 6 | 4 |
 
-It did not improve smoothly, and I think that's more informative than if it
-had. Round 1 ran too easy everywhere, so the creator correctly diagnosed that
-its off-topic clues were leaking the headline-only information gap and
-tightened both clue obliqueness and answer obscurity at once -- which
-overcorrected hard in round 2 (entertainment_fan collapsed to 0/8 and gave
-up, missing even its own full-article topic, because the *answers* had
-become too obscure, not because the clues were too oblique). The creator
-caught that distinction on its own -- it separated "clue wording" from
-"answer choice" as two different knobs with different symptoms, which is not
-a trivial inference from a single aggregate solved-count number -- and
-walked back obscurity for round 3, which promptly overshot back to an 8/8
-ceiling. By round 4-5 it had converged on a real pattern: own-topic
-directness, once set, never needed to change again across the whole run; the
-only two levers that ever needed adjusting were off-topic obliqueness and
-answer obscurity, and it learned to diagnose which one was at fault by
-checking *whether the persona with full-article access on their own topic
-still missed the word* (obscurity problem) *or only missed off-topic words*
-(clue-directness problem). Round 5 landed at distance 1 from the target band
-(only sports_fan one word under), the tightest of the whole run.
+It did not improve smoothly, and that's more informative than if it had.
+Round 1 ran too easy everywhere, so the creator correctly diagnosed that its
+off-topic clues were leaking the headline-only information gap and tightened
+both clue obliqueness and answer obscurity at once -- which overcorrected
+hard in round 2 (entertainment_fan collapsed to 0/8 and gave up, missing even
+its own full-article topic, because the *answers* had become too obscure,
+not because the clues were too oblique). The creator caught that distinction
+on its own -- it separated "clue wording" from "answer choice" as two
+different knobs with different symptoms, which is not a trivial inference
+from a single aggregate solved-count number -- and walked back obscurity for
+round 3, which promptly overshot back to an 8/8 ceiling. By round 4-5 it had
+converged on a real pattern: own-topic directness, once set, never needed to
+change again across the whole run; the only two levers that ever needed
+adjusting were off-topic obliqueness and answer obscurity, and it learned to
+diagnose which one was at fault by checking *whether the persona with
+full-article access on their own topic still missed the word* (obscurity
+problem) *or only missed off-topic words* (clue-directness problem). Round 5
+landed at distance 1 from the target band (only sports_fan one word under),
+the tightest of the whole run.
 
 The held-out final rounds didn't repeat that tight convergence -- they
 average about one word off-target per persona rather than landing dead in
 the band -- which is the honest result of evaluating on news the creator had
 never tuned against, with no further self-editing allowed. No give-ups and
 no collapses, though, which round 2 shows was a real failure mode the system
-is now past. I'd call the improvement real but partial: the creator learned
-a correct, generalizable diagnostic rule (distinguish clue-wording misses
-from answer-obscurity misses by checking who missed what), not just a set of
+is now past. The improvement is real but partial: the creator learned a
+correct, generalizable diagnostic rule (distinguish clue-wording misses from
+answer-obscurity misses by checking who missed what), not just a set of
 settings overfit to the 5 training days.
 
 ## Where the player is unlike a real person

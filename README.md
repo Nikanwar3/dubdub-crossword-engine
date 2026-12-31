@@ -1,11 +1,10 @@
 # Self-improving news crossword engine
 
-Built for the dubdub AI Engineer Intern (Content Engine) assignment: a
-creator agent that turns one day's real news into a 9x9/8-word crossword, a
-player agent that simulates three fixed reader personas solving it, and a
-closed-loop self-improvement cycle where the creator reads how each persona
-played and rewrites its own strategy before the next puzzle -- no human in
-the loop between rounds.
+Two LLM agents, closing a feedback loop on each other: a creator agent that
+turns one day's real news into a 9x9/8-word crossword, and a player agent
+that simulates three fixed reader personas solving it. After every round,
+the creator reads how each persona played and rewrites its own strategy
+before the next puzzle -- no human in the loop between rounds.
 
 ## How it works
 
@@ -60,7 +59,7 @@ state/creator_strategy.json           the creator's evolving "self"
 runs/training/round_1.json ... round_5.json
 runs/final/final-1.json, final-2.json, final-3.json
 improvement_log.md                    auto-written, one entry per training round
-ONE_PAGE.md                            key choices / reflection (see note inside)
+DESIGN_NOTES.md                         key choices, what got rejected, what the creator learned
 run_training.sh                         the one command for the 5 training rounds
 run_final.sh                             the 3-day held-out final run
 ```

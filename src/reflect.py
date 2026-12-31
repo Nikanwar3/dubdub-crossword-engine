@@ -1,9 +1,9 @@
 """The self-improvement step: reads how each persona played a round and asks
 Claude to diagnose the mismatch against the target band (5-6/8 solved per
 persona) and rewrite the creator's own strategy state accordingly. This is
-the literal "update itself" step the assignment requires -- the creator is
-editing its own prompt fragment and tunable parameters based solely on this
-round's feedback, with no human in the loop.
+the literal "update itself" step -- the creator is editing its own prompt
+fragment and tunable parameters based solely on this round's feedback, with
+no human in the loop.
 """
 import claude_client
 
